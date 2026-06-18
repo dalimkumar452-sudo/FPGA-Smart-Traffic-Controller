@@ -1,0 +1,13 @@
+# Vivado build files and logs
+*.jou
+*.log
+*.pb
+*.wdb
+*.dir/
+*.str
+.Xil/
+
+# Simulation generated files
+*.vcd
+*.out
+*.vvp

@@ -1,0 +1,13 @@
+# FPGA Traffic Light Controller - Tool Requirements
+
+1. Simulation Tools:
+   - Icarus Verilog (iverilog) - For compiling and running simulations.
+   - GTKWave - For viewing the .vcd waveform files.
+   - EDA Playground (Optional Web Alternative) - For browser-based simulation.
+
+2. Synthesis & Implementation Tools:
+   - Xilinx Vivado (v2020.1 or newer recommended) - For FPGA synthesis and bitstream generation.
+   - Yosys (Optional Open-Source Alternative) - For RTL synthesis.
+
+3. Target Hardware (Optional for Physical Demo):
+   - Xilinx Artix-7 FPGA Board (e.g., Nexys A7, Basys 3)
